@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.18">
+	<ConfigVersions>
+		<Metadata name="Catalog.Пользователи" id="f8a21f7e-0087-4707-a575-76d63e8077d4" configVersion="6fab9412014441448d5a733d1729565b00000000">
+			<Metadata name="Catalog.Пользователи.Attribute.Пароль" id="085be390-79e8-41e5-a41c-ab3acddd3abb"/>
+			<Metadata name="Catalog.Пользователи.Attribute.ДатаВхода" id="255231b8-1e44-43c3-9630-6e1a98ea859a"/>
+			<Metadata name="Catalog.Пользователи.Attribute.Активность" id="2ddce1ca-8ec3-4916-a2ae-855f35236120"/>
+			<Metadata name="Catalog.Пользователи.Attribute.ПопыткиВхода" id="91d44c42-19b3-4b08-b25a-b538230351ae"/>
+			<Metadata name="Catalog.Пользователи.Attribute.Роль" id="de8c234d-f570-4143-897c-870c73b1ffe5"/>
+		</Metadata>
+		<Metadata name="Catalog.Пользователи.Form.ФормаСписка" id="e187f921-b38e-43c4-b02c-bf7d54e4c0cd" configVersion="29b8692046ae77469a25d85ad9c8ebf600000000"/>
+		<Metadata name="Catalog.Пользователи.Form.ФормаСписка.Form" id="e187f921-b38e-43c4-b02c-bf7d54e4c0cd.0" configVersion="aea264f1e03d6843bb89c208d7f5857100000000"/>
+		<Metadata name="Catalog.Пользователи.ObjectModule" id="f8a21f7e-0087-4707-a575-76d63e8077d4.0" configVersion="aa92b47932410c4e8d2cd8d4300cd17000000000"/>
+		<Metadata name="CommonForm.ФормаАвторизации" id="221ce726-66c9-4128-8b32-3fc5d2e898df" configVersion="9c12c72f0d59e54d9005f5d16342794200000000"/>
+		<Metadata name="CommonForm.ФормаАвторизации.Form" id="221ce726-66c9-4128-8b32-3fc5d2e898df.0" configVersion="180107bb5884c442a1c6dd7302d89d2400000000"/>
+		<Metadata name="CommonForm.ФормаПользователя" id="f23338ba-638d-4122-85fb-837f6c9dc126" configVersion="aa03d0c1faad54479fba1f3342fe05a700000000"/>
+		<Metadata name="CommonForm.ФормаПользователя.Form" id="f23338ba-638d-4122-85fb-837f6c9dc126.0" configVersion="a471e139a0e72348a4fe2a1c629c86fa00000000"/>
+		<Metadata name="CommonForm.ФормаСменыПароля" id="151f27da-f8e6-4994-84de-db4532379e9f" configVersion="4af8d2e9f832d943820392c0b2e26c4800000000"/>
+		<Metadata name="CommonForm.ФормаСменыПароля.Form" id="151f27da-f8e6-4994-84de-db4532379e9f.0" configVersion="13fa49b7d2eb4547b8a3039c34af50f500000000"/>
+		<Metadata name="Configuration.Конфигурация" id="0d4fd16f-ca44-4088-a617-b4d92b6aff4d" configVersion="a7dc1355151b48468ad17293a50ab81000000000"/>
+		<Metadata name="Configuration.Конфигурация.ManagedApplicationModule" id="4d85fa7d-ee98-49ed-8c27-62f4856f4bf2.6" configVersion="aeaea97cd770204c9ff4f44ec461712b00000000"/>
+		<Metadata name="Enum.Роль" id="cb8a730a-b74f-4d8a-9f36-a40737d7bb87" configVersion="d3932014d1e3a94bbe97c99270b1a6c100000000">
+			<Metadata name="Enum.Роль.EnumValue.Администратор" id="12e8961a-413c-41fa-9f7e-a9ee971d4d02"/>
+			<Metadata name="Enum.Роль.EnumValue.Пользователь" id="171dd77e-b958-4b5b-b683-5f1542e18092"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="6a089fb4-8d08-40a3-9126-4a29bece6a39" configVersion="8293158b4e5af24f84e33970c3166d8c00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
